@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>محليتي الاستباقية | محافظة الشرقية — المنصة الرسمية للرصد المبكر وقياس الأثر</title>
+  <title>محليتي الاستباقية | رئاسة مركز ومدينة الزقازيق — محافظة الشرقية</title>
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -162,7 +162,7 @@
               </span>
             </div>
             <p id="header-subtitle" class="text-xs sm:text-sm text-slate-200 mt-0.5 font-semibold">
-              وزارة التنمية المحلية • محافظة الشرقية — بوابة «صوت منطقتك» للرصد المبكر والمشاركة المجتمعية
+              وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — بوابة «صوت منطقتك» للرصد المبكر والمشاركة المجتمعية
             </p>
           </div>
         </div>
@@ -303,20 +303,28 @@
         <div>
           <label class="block text-lg font-extrabold text-slate-900 mb-3 flex items-center gap-2.5">
             <span class="w-7 h-7 rounded-full bg-brand-teal text-white text-sm flex items-center justify-center font-black">1</span>
-            <span>اختر النطاق الجغرافي (المركز / الوحدة المحلية / القرية)</span>
+            <span>اختر النطاق الجغرافي (مركز الزقازيق / الوحدة المحلية التابعة للمركز)</span>
             <span class="text-red-600">*</span>
           </label>
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
             <select id="area-select" required class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-4 py-3.5 text-base font-bold text-slate-900 focus:border-brand-teal focus:bg-white focus:outline-none transition">
-              <option value="" disabled selected>-- اختر الحي أو القرية في محافظة الشرقية --</option>
-              <option value="حي أول الزقازيق|حضري|20|9">حي أول الزقازيق (نطاق حضري عالي الكثافة)</option>
-              <option value="حي ثان الزقازيق|حضري|19|9">حي ثان الزقازيق (نطاق حضري عالي الكثافة)</option>
-              <option value="قرية شيبة النكارية - الزقازيق|ريفي|14|15">قرية شيبة النكارية - مركز الزقازيق (أولوية عدالة مكانية)</option>
-              <option value="قرية بهنباي - الزقازيق|ريفي|13|15">قرية بهنباي - مركز الزقازيق (أولوية عدالة مكانية)</option>
-              <option value="بندر ومركز بلبيس|حضري/ريفي|17|12">بندر ومركز بلبيس</option>
-              <option value="قرية انشاص الرمل - بلبيس|ريفي|14|15">قرية انشاص الرمل - مركز بلبيس (أولوية عدالة مكانية)</option>
-              <option value="بندر ومركز منيا القمح|حضري/ريفي|17|12">بندر ومركز منيا القمح</option>
-              <option value="قرية العزيزية - منيا القمح|ريفي|13|15">قرية العزيزية - مركز منيا القمح (أولوية عدالة مكانية)</option>
+              <option value="" disabled selected>-- اختر مركز الزقازيق أو إحدى الوحدات المحلية الـ 13 --</option>
+              <option value="مركز الزقازيق|مركزي|18|12">مركز الزقازيق (النطاق العام لديوان المركز)</option>
+              <optgroup label="الوحدات المحلية القروية التابعة لمركز الزقازيق (13 وحدة محلية)">
+                <option value="الوحدة المحلية بشيبة النكارية|ريفي|15|15">الوحدة المحلية بشيبة النكارية (7 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بشوبك بسطة|ريفي|15|15">الوحدة المحلية بشوبك بسطة (6 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بأم الزين|ريفي|15|15">الوحدة المحلية بأم الزين (7 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بالنخاس|ريفي|13|15">الوحدة المحلية بالنخاس (قريتان — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية ببهنباي|ريفي|14|15">الوحدة المحلية ببهنباي (4 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بالزنكلون|ريفي|15|15">الوحدة المحلية بالزنكلون (8 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بالعصلوجي|ريفي|16|15">الوحدة المحلية بالعصلوجي (8 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بالطيبة|ريفي|14|15">الوحدة المحلية بالطيبة (4 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية ببيشة قايد|ريفي|16|15">الوحدة المحلية ببيشة قايد (8 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بشنبارة الميمونة|ريفي|14|15">الوحدة المحلية بشنبارة الميمونة (5 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية ببني عامر|ريفي|16|15">الوحدة المحلية ببني عامر (7 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية بالزهراء|ريفي|15|15">الوحدة المحلية بالزهراء (5 قرى — أولوية عدالة مكانية)</option>
+                <option value="الوحدة المحلية ببردين|ريفي|15|15">الوحدة المحلية ببردين (4 قرى — أولوية عدالة مكانية)</option>
+              </optgroup>
             </select>
 
             <button type="button" onclick="simulateGPS()" class="w-full rounded-xl border-2 border-dashed border-brand-teal bg-brand-light/50 hover:bg-brand-light text-brand-dark font-extrabold text-base px-4 py-3.5 flex items-center justify-center gap-2.5 transition">
@@ -653,7 +661,7 @@
       <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex items-center justify-between">
         <div>
           <span class="text-sm sm:text-base font-extrabold text-slate-600 block">العدالة المكانية (القرى)</span>
-          <span id="kpi-rural" class="text-3xl sm:text-4xl font-black text-brand-gold mt-1 block">57%</span>
+          <span id="kpi-rural" class="text-3xl sm:text-4xl font-black text-brand-gold mt-1 block">100%</span>
           <span class="text-sm text-slate-600 font-bold mt-1 block">حالات النطاق الريفي الأقل خدمة</span>
         </div>
         <div class="w-13 h-13 p-3.5 rounded-2xl bg-brand-goldLight text-brand-gold flex items-center justify-center text-2xl">
@@ -810,7 +818,7 @@
       <span class="text-sm font-extrabold text-brand-gold bg-brand-goldLight px-3.5 py-1 rounded-full">الإطار المؤسسي والحوكمة</span>
       <h2 class="text-2xl sm:text-3xl font-black text-slate-900">عن مبادرة «محليتي الاستباقية» ومنظومة المعايير الستة</h2>
       <p class="text-base sm:text-lg text-slate-700 leading-relaxed">
-        تهدف المبادرة إلى تحويل الإدارة المحلية في محافظة الشرقية من انتظار الشكوى بعد تفاقم العطل إلى <strong>الرصد المبكر والتدخل الوقائي المخطط</strong>، مع إشراك المواطن عبر بوابة «صوت منطقتك» وقياس الأثر الفعلي على جودة الحياة.
+        تهدف المبادرة إلى تحويل الإدارة المحلية في رئاسة مركز ومدينة الزقازيق (محافظة الشرقية) ووحداته المحلية القروية الـ 13 من انتظار الشكوى بعد تفاقم العطل إلى <strong>الرصد المبكر والتدخل الوقائي المخطط</strong>، مع إشراك المواطن عبر بوابة «صوت منطقتك» وقياس الأثر الفعلي على جودة الحياة.
       </p>
     </div>
 
@@ -988,7 +996,7 @@
   <footer class="bg-brand-dark text-white border-t-2 border-brand-teal py-6 mt-10">
     <div class="w-full px-4 sm:px-8 lg:px-12 flex flex-col lg:flex-row items-center justify-between gap-4 text-sm sm:text-base">
       <div class="font-bold text-slate-100 text-center lg:text-right">
-        وزارة التنمية المحلية • محافظة الشرقية — الإدارة العامة للتخطيط الاستراتيجي ونظم المعلومات
+        وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — الإدارة العامة للتخطيط الاستراتيجي ونظم المعلومات
       </div>
       <div class="font-semibold text-teal-200 text-center lg:text-left">
         منصة «محليتي الاستباقية» الرسمية • برنامج الـ 12 أسبوعاً والموازنة الاقتصادية (95,000 جنيه)
@@ -1005,14 +1013,14 @@
     const DEFAULT_REPORTS = [
       {
         id: 'SHQ-2026-104',
-        area: 'قرية شيبة النكارية - الزقازيق',
+        area: 'الوحدة المحلية بشيبة النكارية',
         areaType: 'ريفي',
         category: 'إنارة وكهرباء',
         icon: '💡',
         desc: 'ميل عمود إنارة وتكرر تذبذب الإنارة عند مدخل القرية وقرب المدرسة مع رصد مبكر قبل وقوع عطل كامل.',
         recurrence: 5,
         status: 'مرصود - بانتظار التدخل',
-        agency: 'رئاسة مركز الزقازيق — قسم الإنارة العامة',
+        agency: 'الوحدة المحلية بشيبة النكارية — قسم الإنارة العامة',
         time: 'منذ 35 دقيقة',
         note: 'تم تسجيل الإحداثي ورفع الحالة لنقطة الاتصال بالمركز.',
         breakdown: {
@@ -1027,20 +1035,20 @@
       },
       {
         id: 'SHQ-2026-103',
-        area: 'حي أول الزقازيق',
-        areaType: 'حضري',
+        area: 'الوحدة المحلية بأم الزين',
+        areaType: 'ريفي',
         category: 'مياه وصرف صحي',
         icon: '💧',
-        desc: 'بداية هبوط حول غرفة تفتيش صرف صحي بشارع المحافظة مع نشع مياه مستمر يهدد بطفح واسع.',
+        desc: 'بداية هبوط حول غرفة تفتيش صرف صحي بمدخل قرية أم الزين مع نشع مياه مستمر يهدد بطفح واسع.',
         recurrence: 4,
         status: 'تم توجيه صيانة وقائية',
-        agency: 'شركة مياه الشرب والصرف الصحي بالشرقية',
+        agency: 'الوحدة المحلية بأم الزين وشركة مياه الشرب والصرف الصحي بالشرقية',
         time: 'منذ ساعتين',
         note: 'تم تحريك فرقة تطهير وإصلاح الغطاء قبل تفاقم الهبوط.',
         breakdown: {
-          need: 24,
-          population: 20,
-          equity: 9,
+          need: 22,
+          population: 16,
+          equity: 15,
           impact: 14,
           readiness: 12,
           economy: 8
@@ -1049,7 +1057,7 @@
       },
       {
         id: 'SHQ-2026-102',
-        area: 'قرية بهنباي - الزقازيق',
+        area: 'الوحدة المحلية ببهنباي',
         areaType: 'ريفي',
         category: 'طرق وهبوط أرضي',
         icon: '🕳️',
@@ -1071,20 +1079,20 @@
       },
       {
         id: 'SHQ-2026-101',
-        area: 'بندر ومركز بلبيس',
-        areaType: 'حضري/ريفي',
+        area: 'الوحدة المحلية ببردين',
+        areaType: 'ريفي',
         category: 'نظافة ومخلفات',
         icon: '🗑️',
-        desc: 'بدء تراكم مخلفات في نقطة ثابتة بمنطقة المنشية قبل تحولها لبؤرة تجمع.',
+        desc: 'بدء تراكم مخلفات في نقطة ثابتة بمدخل قرية بردين قبل تحولها لبؤرة تجمع.',
         recurrence: 3,
         status: 'تم توجيه صيانة وقائية',
-        agency: 'رئاسة مركز ومدينة بلبيس — جهاز النظافة',
+        agency: 'الوحدة المحلية ببردين — قسم النظافة وتحسين البيئة',
         time: 'أمس',
         note: 'تم إدراج النقطة في خطة الرفع الصباحي اليومي.',
         breakdown: {
-          need: 18,
-          population: 16,
-          equity: 11,
+          need: 16,
+          population: 14,
+          equity: 15,
           impact: 11,
           readiness: 13,
           economy: 8
@@ -1093,14 +1101,14 @@
       },
       {
         id: 'SHQ-2026-100',
-        area: 'قرية العزيزية - منيا القمح',
+        area: 'الوحدة المحلية بالعصلوجي',
         areaType: 'ريفي',
         category: 'احتياج خدمي ومرافق',
         icon: '🏫',
-        desc: 'الحاجة لصيانة وقائية بسور الوحدة الصحية بالقرية لخدمة أهالي 4 عزب مجاورة.',
+        desc: 'الحاجة لصيانة وقائية بسور الوحدة الصحية بقرية العصلوجي لخدمة القرى والتوابع المجاورة.',
         recurrence: 2,
         status: 'مرصود - بانتظار التدخل',
-        agency: 'مديرية الشئون الصحية بالشرقية',
+        agency: 'الوحدة المحلية بالعصلوجي ومديرية الشئون الصحية بالشرقية',
         time: 'أمس',
         note: 'مرفوع ضمن قائمة أولويات المرافق بالوحدة المحلية.',
         breakdown: {
@@ -1115,21 +1123,21 @@
       },
       {
         id: 'SHQ-2026-099',
-        area: 'حي ثان الزقازيق',
-        areaType: 'حضري',
+        area: 'الوحدة المحلية بشوبك بسطة',
+        areaType: 'ريفي',
         category: 'مقترح تطويري',
         icon: '✨',
-        desc: 'مقترح بتنظيم مساحة انتظار وسوق حضاري مصغر لتخفيف التكدس المروري بالمنطقة.',
+        desc: 'مقترح بتنظيم مساحة انتظار وسوق حضاري مصغر بقرية شوبك بسطة لتخفيف التكدس المروري.',
         recurrence: 2,
         status: 'مرصود - بانتظار التدخل',
-        agency: 'الإدارة العامة للتخطيط الاستراتيجي والمشروعات',
+        agency: 'الوحدة المحلية بشوبك بسطة والإدارة العامة للتخطيط الاستراتيجي',
         time: 'منذ يومين',
         note: 'تم تقييم المقترح وإدراجه للدراسة الفنية ضمن دورة التخطيط.',
         breakdown: {
-          need: 9,
-          population: 12,
-          equity: 6,
-          impact: 5,
+          need: 8,
+          population: 8,
+          equity: 12,
+          impact: 4,
           readiness: 4,
           economy: 3
         },
@@ -1137,14 +1145,14 @@
       },
       {
         id: 'SHQ-2026-098',
-        area: 'قرية انشاص الرمل - بلبيس',
+        area: 'الوحدة المحلية بشنبارة الميمونة',
         areaType: 'ريفي',
         category: 'إنارة وكهرباء',
         icon: '💡',
-        desc: 'صيانة واستبدال كشافات تالفة بالمدخل الشرقي للقرية قبل دخول فصل الشتاء.',
+        desc: 'صيانة واستبدال كشافات تالفة بالمدخل الشرقي لقرية شنبارة الميمونة قبل دخول فصل الشتاء.',
         recurrence: 4,
         status: 'تم الحل ومنع الأزمة',
-        agency: 'الوحدة المحلية بانشاص الرمل',
+        agency: 'الوحدة المحلية بشنبارة الميمونة',
         time: 'منذ 3 أيام',
         note: 'تم الإصلاح والتحقق الميداني وتأكيد عدم تكرار العطل.',
         breakdown: {
@@ -1278,7 +1286,7 @@ let selectedCategoryBase = 18;
       showToast('تم الخروج من المنظومة والعودة لموقع المواطن.', 'success');
     }
 
-    const STORAGE_KEY = 'mahalliyati_sharqia_demo_v1';
+    const STORAGE_KEY = 'mahalliyati_zagazig_demo_v3';
 
     function cloneSeed() { return JSON.parse(JSON.stringify(DEFAULT_REPORTS)); }
 
@@ -1366,10 +1374,10 @@ let selectedCategoryBase = 18;
 
     function fillDemoReport() {
       const scenarios = [
-        { area: 3, cat: 1, sev: 2, tpl: 0 },
-        { area: 7, cat: 0, sev: 1, tpl: 2 },
+        { area: 2, cat: 1, sev: 2, tpl: 0 },
+        { area: 14, cat: 0, sev: 1, tpl: 2 },
         { area: 1, cat: 3, sev: 2, tpl: 1 },
-        { area: 5, cat: 2, sev: 0, tpl: 0 }
+        { area: 8, cat: 2, sev: 0, tpl: 0 }
       ];
       const sc = scenarios[demoScenarioIndex % scenarios.length];
       demoScenarioIndex++;
@@ -1420,7 +1428,7 @@ let selectedCategoryBase = 18;
         navCitizen.classList.remove('hidden');
         navSystem.classList.add('hidden');
         if (planBadge) planBadge.classList.add('hidden');
-        if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية — بوابة «صوت منطقتك» للرصد المبكر والمشاركة المجتمعية';
+        if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — بوابة «صوت منطقتك» للرصد المبكر والمشاركة المجتمعية';
         switchView('citizen');
       } else {
         btnSystem.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-black transition-all flex items-center gap-2 bg-white text-brand-dark shadow';
@@ -1428,7 +1436,7 @@ let selectedCategoryBase = 18;
         navSystem.classList.remove('hidden');
         navCitizen.classList.add('hidden');
         if (planBadge) planBadge.classList.remove('hidden');
-        if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية — غرفة العمليات الاستباقية، الفرز الذكي (100 نقطة)، ومتابعة الـ 12 أسبوعاً';
+        if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — غرفة العمليات الاستباقية، الفرز الذكي (100 نقطة)، ومتابعة الـ 12 أسبوعاً';
         switchView('dashboard');
       }
     }
@@ -1492,7 +1500,7 @@ let selectedCategoryBase = 18;
       } else {
         pill.className = 'text-xs sm:text-sm bg-emerald-600/30 border border-emerald-400/50 text-emerald-100 px-3 py-0.5 rounded-full font-bold flex items-center gap-1.5';
         pill.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span><span>متصل بالشبكة</span>';
-        btnLabel.innerText = 'محاكاة انقطاع الشبكة بالقرى';
+        btnLabel.innerText = 'محاكاة انقطاع الشبكة';
         showToast('عاد الاتصال بالشبكة! يمكنك الآن مزامنة البلاغات المحفوظة.', 'success');
       }
     }
@@ -1575,9 +1583,9 @@ let selectedCategoryBase = 18;
         btnText.innerText = 'تم تحديد الموقع الجغرافي بنجاح ✓';
         resultBox.classList.remove('hidden');
         if (!areaSelect.value) {
-          areaSelect.selectedIndex = 3;
+          areaSelect.selectedIndex = Math.min(2, areaSelect.options.length - 1);
         }
-        const areaName = areaSelect.value.split('|')[0];
+        const areaName = areaSelect.value ? areaSelect.value.split('|')[0] : 'مركز الزقازيق';
         addressText.innerHTML = `<i class="fa-solid fa-location-dot ml-1.5"></i> النطاق المربوط مكانياً: ${areaName}`;
         coordsText.innerText = '30.5877° N, 31.5020° E';
         showToast('تم ربط الموقع بإحداثيات GIS تلقائياً', 'success');
@@ -1620,12 +1628,12 @@ let selectedCategoryBase = 18;
       const totalScore = Math.min(99, needPts + popPts + equityPts + impactPts + readinessPts + economyPts);
 
       const agencyMap = {
-        'إنارة وكهرباء': `رئاسة ${areaName} — قسم الإنارة العامة`,
+        'إنارة وكهرباء': `${areaName} — قسم الإنارة العامة`,
         'طرق وهبوط أرضي': 'مديرية الطرق والنقل بالشرقية — وحدة الصيانة الوقائية',
         'مياه وصرف صحي': 'شركة مياه الشرب والصرف الصحي بالشرقية',
         'نظافة ومخلفات': `جهاز تحسين البيئة والنظافة — ${areaName}`,
         'احتياج خدمي ومرافق': 'المديرية الخدمية المختصة والإدارة العامة للتخطيط',
-        'مقترح تطويري': 'الإدارة العامة للتخطيط الاستراتيجي — محافظة الشرقية'
+        'مقترح تطويري': 'الإدارة العامة للتخطيط الاستراتيجي — رئاسة مركز ومدينة الزقازيق'
       };
 
       let newId;
@@ -2074,7 +2082,7 @@ let selectedCategoryBase = 18;
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = 'mahalliyati_sharqia_priorities.csv';
+      link.download = 'mahalliyati_zagazig_priorities.csv';
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
