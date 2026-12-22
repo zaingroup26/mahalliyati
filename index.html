@@ -153,9 +153,6 @@
           <div>
             <div class="flex flex-wrap items-center gap-2.5">
               <h1 class="text-xl sm:text-2xl font-black tracking-tight text-white">محليتي الاستباقية</h1>
-              <span id="header-plan-badge" class="hidden text-xs sm:text-sm bg-brand-teal border border-teal-300/40 text-teal-50 px-3 py-0.5 rounded-full font-bold">
-                خطة 12 أسبوعاً • موازنة 95,000 جنيه
-              </span>
               <span id="network-status-pill" class="text-xs sm:text-sm bg-emerald-600/30 border border-emerald-400/50 text-emerald-100 px-3 py-0.5 rounded-full font-bold flex items-center gap-1.5">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
                 <span>متصل بالشبكة</span>
@@ -205,7 +202,7 @@
       </nav>
 
       <!-- System / Executive Mode Navigation (4-Tab Bar) -->
-      <nav id="nav-system-mode" aria-label="تنقل المنظومة" class="hidden pt-3 grid grid-cols-2 lg:grid-cols-4 gap-2.5 w-full no-print">
+      <nav id="nav-system-mode" aria-label="تنقل المنظومة" class="hidden pt-3 grid grid-cols-1 sm:grid-cols-3 gap-2.5 w-full no-print">
         <button id="stab-dashboard" onclick="switchView('dashboard')" class="w-full py-3 px-4 rounded-xl text-sm sm:text-base font-extrabold transition-all flex items-center justify-center gap-2.5 bg-white text-brand-dark shadow-md">
           <i class="fa-solid fa-chart-line text-brand-gold text-lg"></i>
           <span>غرفة العمليات والفرز الذكي</span>
@@ -215,11 +212,6 @@
         <button id="stab-tracking" onclick="switchView('tracking')" class="w-full py-3 px-4 rounded-xl text-sm sm:text-base font-extrabold transition-all flex items-center justify-center gap-2.5 bg-brand-teal/60 text-white hover:bg-brand-teal">
           <i class="fa-solid fa-route text-brand-gold text-lg"></i>
           <span>تتبع الحالات والمسار</span>
-        </button>
-
-        <button id="stab-roadmap" onclick="switchView('roadmap')" class="w-full py-3 px-4 rounded-xl text-sm sm:text-base font-extrabold transition-all flex items-center justify-center gap-2.5 bg-brand-teal/60 text-white hover:bg-brand-teal">
-          <i class="fa-solid fa-calendar-check text-brand-gold text-lg"></i>
-          <span>خطة 12 أسبوعاً والموازنة</span>
         </button>
 
         <button id="stab-governance" onclick="switchView('governance')" class="w-full py-3 px-4 rounded-xl text-sm sm:text-base font-extrabold transition-all flex items-center justify-center gap-2.5 bg-brand-teal/60 text-white hover:bg-brand-teal">
@@ -568,7 +560,7 @@
         <span>ضوابط إعلان أسباب قبول أو تأجيل المقترحات (شفافية بلا إفصاح عن هوية)</span>
       </h3>
       <p class="text-base sm:text-lg text-amber-950/90 leading-relaxed font-medium">
-        تُفرز جميع المقترحات بنسبة <strong>100%</strong> وتُعلن أسباب الترتيب بشكل جمعي وموضوعي: تُقدَّم التدخلات ذات الفجوة الأعلى والتكرار الأكبر والجاهزية الأسرع في دورة الـ 12 أسبوعاً، بينما تُؤجَّل المقترحات ذات الكلفة الاستثمارية الأعلى أو التي تتطلب موافقات قطاعية إضافية لإدراجها في دورات التخطيط اللاحقة مع الحفاظ الكامل على سرية بيانات مقدميها.
+        تُفرز جميع المقترحات بنسبة <strong>100%</strong> وتُعلن أسباب الترتيب بشكل جمعي وموضوعي: تُقدَّم التدخلات ذات الفجوة الأعلى والتكرار الأكبر والجاهزية الأسرع في خطة التنفيذ الحالية، بينما تُؤجَّل المقترحات ذات الكلفة الاستثمارية الأعلى أو التي تتطلب موافقات قطاعية إضافية لإدراجها في دورات التخطيط اللاحقة مع الحفاظ الكامل على سرية بيانات مقدميها.
       </p>
     </div>
 
@@ -651,7 +643,7 @@
         <div>
           <span class="text-sm sm:text-base font-extrabold text-slate-600 block">تحسن زمن الاستجابة</span>
           <span class="text-3xl sm:text-4xl font-black text-brand-teal mt-1 block">-32%</span>
-          <span class="text-sm text-emerald-700 font-bold mt-1 block">المستهدف ≥ 30% في 12 أسبوعاً</span>
+          <span class="text-sm text-emerald-700 font-bold mt-1 block">المستهدف ≥ 30%</span>
         </div>
         <div class="w-13 h-13 p-3.5 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-2xl">
           <i class="fa-solid fa-stopwatch"></i>
@@ -736,7 +728,7 @@
     <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-5">
       <div>
         <span class="text-sm font-extrabold text-brand-teal bg-brand-light px-3 py-1 rounded-full">مؤشرات الأداء والأثر المعتمدة</span>
-        <h3 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">لوحة قياس الأثر الفعلي بنهاية الـ 12 أسبوعاً (8 مؤشرات)</h3>
+        <h3 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">لوحة قياس الأثر الفعلي (8 مؤشرات)</h3>
       </div>
       <div id="impact-kpis-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <!-- Injected by JS -->
@@ -745,69 +737,6 @@
 
   </main>
 
-  <!-- ===================================================================== -->
-  <!-- VIEW 4: 12-WEEK ROADMAP & 95,000 EGP ECONOMICAL BUDGET                 -->
-  <!-- ===================================================================== -->
-  <main id="view-roadmap" class="hidden flex-1 w-full px-4 sm:px-8 lg:px-12 py-6 sm:py-8 space-y-6">
-    
-    <!-- Top Banner -->
-    <div class="bg-gradient-to-l from-brand-dark to-brand-teal rounded-2xl p-6 sm:p-8 text-white shadow-md flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-      <div>
-        <span class="text-sm font-extrabold text-amber-300 bg-white/10 px-3.5 py-1 rounded-full">برنامج التنفيذ السريع (12 أسبوعاً)</span>
-        <h2 class="text-2xl sm:text-3xl font-black mt-2">متابعة الأسابيع الـ 12 والموازنة الاقتصادية (95,000 جنيه)</h2>
-        <p class="text-base sm:text-lg text-teal-100 mt-1.5 leading-relaxed">
-          نبدأ بما نملك: صفر تكلفة برمجيات أو أجهزة جديدة، مع توجيه الموازنة بالكامل للتحقق الميداني والتوعية وورش نقاط الاتصال.
-        </p>
-      </div>
-      <div class="bg-white/15 border border-white/20 rounded-2xl p-5 text-center shrink-0">
-        <span class="text-sm font-bold text-amber-200 block">إجمالي الموازنة التشغيلية</span>
-        <span class="text-3xl sm:text-4xl font-black text-white block mt-1">95,000 ج.م</span>
-        <span class="text-xs sm:text-sm text-teal-100 block mt-1">لمدة 12 أسبوعاً كاملة</span>
-      </div>
-    </div>
-
-    <!-- Interactive Week Selector & Progress -->
-    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <h3 class="text-xl sm:text-2xl font-black text-slate-900">خارطة الطريق الأسبوعية (اختر الأسبوع لاستعراض المخرجات)</h3>
-          <p class="text-base text-slate-600 mt-1">توزيع الأنشطة التنفيذية من الأسبوع الأول (التأسيس) حتى الأسبوع الثاني عشر (قياس الأثر والتعميم).</p>
-        </div>
-        <div class="bg-brand-light text-brand-dark px-4 py-2 rounded-xl font-black text-base">
-          الأسبوع النشط: <span id="active-week-label">الأسبوع 6</span>
-        </div>
-      </div>
-
-      <div id="weeks-buttons-grid" class="grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-12 gap-2.5">
-        <!-- Week 1..12 buttons injected by JS -->
-      </div>
-
-      <div id="active-week-detail" class="bg-slate-50 border-2 border-brand-teal/30 rounded-2xl p-6">
-        <!-- Selected week details injected by JS -->
-      </div>
-    </div>
-
-    <!-- 95,000 EGP Budget Breakdown Table -->
-    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-5">
-      <h3 class="text-xl sm:text-2xl font-black text-slate-900">تفصيل بنود الموازنة الاقتصادية (95,000 جنيه مصري)</h3>
-      <div class="overflow-x-auto">
-        <table class="w-full text-right border-collapse">
-          <thead>
-            <tr class="bg-brand-dark text-white text-base font-extrabold">
-              <th class="py-4 px-5">البند المالي</th>
-              <th class="py-4 px-5">آلية التدبير والاعتماد على المتاح</th>
-              <th class="py-4 px-5">المخصص المالي</th>
-              <th class="py-4 px-5">نسبة الصرف التجريبي</th>
-            </tr>
-          </thead>
-          <tbody id="budget-table-body" class="divide-y divide-slate-200 text-base">
-            <!-- Budget rows injected by JS -->
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-  </main>
 
   <!-- ===================================================================== -->
   <!-- VIEW 5: INITIATIVE & GOVERNANCE («المبادرة والحوكمة»)                 -->
@@ -999,7 +928,7 @@
         وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — الإدارة العامة للتخطيط الاستراتيجي ونظم المعلومات
       </div>
       <div class="font-semibold text-teal-200 text-center lg:text-left">
-        منصة «محليتي الاستباقية» الرسمية • برنامج الـ 12 أسبوعاً والموازنة الاقتصادية (95,000 جنيه)
+        منصة «محليتي الاستباقية» الرسمية • رئاسة مركز ومدينة الزقازيق
         <button type="button" id="footer-staff-btn" onclick="openStaffLogin()" class="no-print mr-3 text-xs font-bold text-teal-100/70 hover:text-white underline underline-offset-4">دخول العاملين</button>
       </div>
     </div>
@@ -1200,29 +1129,6 @@
       ]
     };
 
-    const WEEKS_PLAN = [
-      { week: 1, phase: 'التأسيس والإعداد', owner: 'السكرتير العام والتخطيط الاستراتيجي', activity: 'تشكيل اللجنة الإشرافية والفريق التنفيذي وتحديد نطاق التجربة.', output: 'قرار تشكيل وخطة عمل معتمدة' },
-      { week: 2, phase: 'التأسيس والإعداد', owner: 'الوحدة المحلية والمديريات الخدمية', activity: 'قياس خط الأساس وحصر المرافق في القطاعات الثلاثة المستهدفة.', output: 'قائمة حصر وبيانات خط الأساس' },
-      { week: 3, phase: 'التأسيس والإعداد', owner: 'نظم المعلومات والتخطيط', activity: 'بناء السجل الموحد وخريطة الفجوات المكانية (GIS).', output: 'خريطة مكانية أولية للفجوات' },
-      { week: 4, phase: 'التأسيس والإعداد', owner: 'رئيس الوحدة المحلية', activity: 'تفعيل فرق الرصد والإنذار المبكر ونقاط الاتصال بالقرى.', output: 'فرق رصد ميداني وسجل موحد' },
-      { week: 5, phase: 'التشغيل والرصد', owner: 'الوحدة والعلاقات العامة', activity: 'إطلاق بوابة «صوت منطقتك» وتفعيل الفرز التلقائي (100 نقطة).', output: 'بوابة نشطة وسجل احتياجات ومقترحات' },
-      { week: 6, phase: 'التشغيل والرصد', owner: 'فريق المشروع والجهات الفنية', activity: 'تشغيل لوحة المؤشرات واعتماد حزمة الأولويات الأولى.', output: 'قائمة أولويات وتوزيع مسؤوليات' },
-      { week: 7, phase: 'التدخل الوقائي', owner: 'الوحدة والجهات المنفذة', activity: 'بدء تنفيذ التدخلات ذات الأولوية القصوى في الإنارة والطرق والنظافة.', output: 'تقارير تقدم أسبوعية' },
-      { week: 8, phase: 'التدخل الوقائي', owner: 'الإدارات الفنية والمرافق', activity: 'تنفيذ الصيانة الوقائية للبؤر عالية التكرار قبل تفاقمها.', output: 'سجلات صيانة وقائية منفذة' },
-      { week: 9, phase: 'التحقق والقياس', owner: 'فريق المتابعة والجهات الفنية', activity: 'تنفيذ زيارات التحقق الميداني المفاجئة وضبط الجودة.', output: 'محاضر تحقق ميداني معتمدة' },
-      { week: 10, phase: 'التحقق والقياس', owner: 'المتابعة وتقييم الأداء', activity: 'قياس مؤشرات خفض التكرار وتحسن متوسط زمن الاستجابة.', output: 'تقرير مؤشرات الأداء المقارنة' },
-      { week: 11, phase: 'التحقق والقياس', owner: 'العلاقات العامة والمتابعة', activity: 'تنفيذ استطلاع قياس رضا المواطنين قبل وبعد التدخل.', output: 'تقرير تحليل رضا المستفيدين' },
-      { week: 12, phase: 'التقييم والتعميم', owner: 'التخطيط واللجنة الإشرافية', activity: 'إعداد التقرير الختامي للأثر وخطة التعميم على باقي المراكز.', output: 'تقرير ختامي وخطة توسع' }
-    ];
-
-    const BUDGET_ITEMS = [
-      { item: 'المنصة الرقمية والخرائط المكانية (GIS)', mechanism: 'الاعتماد على خوادم وأدوات المحافظة القائمة', cost: '0 جنيه', progress: 'مفعّل مجاناً (100%)' },
-      { item: 'فريق العمل والرصد ونقاط الاتصال', mechanism: 'تكليف داخلي من الكوادر الحالية بالمحافظة والوحدات', cost: '0 جنيه', progress: 'مفعّل مجاناً (100%)' },
-      { item: 'انتقالات التحقق الميداني المفاجئ', mechanism: 'بدلات زيارات ميدانية للقرى والعزب المستهدفة', cost: '40,000 جنيه', progress: '45% منصرف تجريبياً' },
-      { item: 'حملات التوعية وملصقات QR', mechanism: 'طباعة ملصقات الوصول السريع بالمراكز والوحدات والقرى', cost: '30,000 جنيه', progress: '60% منصرف تجريبياً' },
-      { item: 'ورش تدريب نقاط الاتصال واحتياطي طارئ', mechanism: 'تدريب عملي لمسؤولي الوحدات المحلية ومستلزمات تشغيل', cost: '25,000 جنيه', progress: '40% منصرف تجريبياً' }
-    ];
-
     const IMPACT_KPIS = [
       { title: 'نسبة حصر المرافق المستهدفة', value: '100%', target: 'المستهدف: 100%', color: 'text-brand-dark' },
       { title: 'تحديث قاعدة البيانات المكانية', value: '94%', target: 'المستهدف: ≥ 90%', color: 'text-brand-teal' },
@@ -1231,7 +1137,7 @@
       { title: 'تقييم المقترحات المسجلة', value: '100%', target: 'المستهدف: 100%', color: 'text-brand-gold' },
       { title: 'تنفيذ التدخلات المعتمدة', value: '88%', target: 'المستهدف: ≥ 85%', color: 'text-brand-teal' },
       { title: 'قياس رضا المواطنين (قبل/بعد)', value: '+29%', target: 'تحسن ملحوظ بعد التدخل', color: 'text-brand-dark' },
-      { title: 'انتظام التقارير الأسبوعية', value: '6 / 12', target: '12 تقريراً خلال الدورة', color: 'text-slate-800' }
+      { title: 'انتظام تقارير المتابعة الدورية', value: 'منتظم', target: 'متابعة دورية مستمرة', color: 'text-slate-800' }
     ];
 
     // Application State
@@ -1243,8 +1149,7 @@
     let selectedModalReportId = null;
     let lastReceiptId = 'SHQ-2026-104';
     let currentTrackedId = 'SHQ-2026-104';
-    let activeWeekNumber = 6;
-let selectedCategoryBase = 18;
+    let selectedCategoryBase = 18;
     let selectedCategoryIcon = '📌';
     let selectedSeverityScore = 14;
     let demoScenarioIndex = 0;
@@ -1419,7 +1324,6 @@ let selectedCategoryBase = 18;
       const btnSystem = document.getElementById('role-btn-system');
       const navCitizen = document.getElementById('nav-citizen-mode');
       const navSystem = document.getElementById('nav-system-mode');
-      const planBadge = document.getElementById('header-plan-badge');
       const subtitle = document.getElementById('header-subtitle');
 
       if (role === 'citizen') {
@@ -1427,7 +1331,6 @@ let selectedCategoryBase = 18;
         btnSystem.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-black transition-all flex items-center gap-2 text-teal-100 hover:text-white';
         navCitizen.classList.remove('hidden');
         navSystem.classList.add('hidden');
-        if (planBadge) planBadge.classList.add('hidden');
         if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — بوابة «صوت منطقتك» للرصد المبكر والمشاركة المجتمعية';
         switchView('citizen');
       } else {
@@ -1435,14 +1338,13 @@ let selectedCategoryBase = 18;
         btnCitizen.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-black transition-all flex items-center gap-2 text-teal-100 hover:text-white';
         navSystem.classList.remove('hidden');
         navCitizen.classList.add('hidden');
-        if (planBadge) planBadge.classList.remove('hidden');
-        if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — غرفة العمليات الاستباقية، الفرز الذكي (100 نقطة)، ومتابعة الـ 12 أسبوعاً';
+        if (subtitle) subtitle.innerText = 'وزارة التنمية المحلية • محافظة الشرقية • رئاسة مركز ومدينة الزقازيق — غرفة العمليات الاستباقية والفرز الذكي (100 نقطة)';
         switchView('dashboard');
       }
     }
 
     function switchView(viewName) {
-      const views = ['citizen', 'tracking', 'dashboard', 'roadmap', 'governance'];
+      const views = ['citizen', 'tracking', 'dashboard', 'governance'];
       views.forEach(v => {
         const viewEl = document.getElementById(`view-${v}`);
         if (!viewEl) return;
@@ -1467,7 +1369,7 @@ let selectedCategoryBase = 18;
       });
 
       // Update active state for System mode tabs
-      ['dashboard', 'tracking', 'roadmap', 'governance'].forEach(t => {
+      ['dashboard', 'tracking', 'governance'].forEach(t => {
         const el = document.getElementById(`stab-${t}`);
         if (!el) return;
         if (t === viewName) {
@@ -1481,7 +1383,6 @@ let selectedCategoryBase = 18;
 
       if (viewName === 'tracking') renderTrackingView(currentAppRole === 'citizen' ? citizenTrackedId : currentTrackedId);
       if (viewName === 'dashboard') renderDashboardTable();
-      if (viewName === 'roadmap') renderRoadmapView();
 
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -2090,55 +1991,6 @@ let selectedCategoryBase = 18;
       showToast('تم تصدير سجل الأولويات بصيغة CSV بنجاح!', 'success');
     }
 
-    // 8. 12-Week Roadmap & Budget Renderer
-    function renderRoadmapView() {
-      const grid = document.getElementById('weeks-buttons-grid');
-      if (grid) {
-        grid.innerHTML = WEEKS_PLAN.map(w => `
-          <button type="button" onclick="selectRoadmapWeek(${w.week})" class="py-2.5 px-2 rounded-xl font-extrabold text-sm sm:text-base border-2 transition ${w.week === activeWeekNumber ? 'bg-brand-dark text-white border-brand-dark shadow' : 'bg-slate-50 text-slate-800 border-slate-200 hover:border-brand-teal'}">
-            أسبوع ${w.week}
-          </button>
-        `).join('');
-      }
-
-      const selected = WEEKS_PLAN.find(w => w.week === activeWeekNumber) || WEEKS_PLAN[5];
-      document.getElementById('active-week-label').innerText = `الأسبوع ${selected.week} (${selected.phase})`;
-      document.getElementById('active-week-detail').innerHTML = `
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-          <div>
-            <span class="text-sm font-extrabold text-brand-teal block">المرحلة والمسؤول الرئيسي</span>
-            <h4 class="text-lg sm:text-xl font-black text-slate-900 mt-1">الأسبوع ${selected.week}: ${selected.phase}</h4>
-            <p class="text-base font-bold text-slate-700 mt-1">${selected.owner}</p>
-          </div>
-          <div>
-            <span class="text-sm font-extrabold text-brand-teal block">النشاط التنفيذي المستهدف</span>
-            <p class="text-base sm:text-lg font-bold text-slate-900 mt-1 leading-relaxed">${selected.activity}</p>
-          </div>
-          <div class="bg-white rounded-xl p-4 border border-slate-200">
-            <span class="text-sm font-extrabold text-brand-gold block">المخرج القابل للقياس</span>
-            <p class="text-base sm:text-lg font-black text-brand-dark mt-1">${selected.output}</p>
-          </div>
-        </div>
-      `;
-
-      const budgetBody = document.getElementById('budget-table-body');
-      if (budgetBody) {
-        budgetBody.innerHTML = BUDGET_ITEMS.map(b => `
-          <tr class="hover:bg-slate-50">
-            <td class="py-4 px-5 font-extrabold text-slate-900">${b.item}</td>
-            <td class="py-4 px-5 text-slate-700 font-semibold">${b.mechanism}</td>
-            <td class="py-4 px-5 font-black text-brand-teal whitespace-nowrap">${b.cost}</td>
-            <td class="py-4 px-5 font-bold text-slate-700 whitespace-nowrap">${b.progress}</td>
-          </tr>
-        `).join('');
-      }
-    }
-
-    function selectRoadmapWeek(weekNum) {
-      activeWeekNumber = weekNum;
-      renderRoadmapView();
-    }
-
     // 9. Toast Notification Helper
     function showToast(message, type = 'success') {
       const container = document.getElementById('toast-container');
@@ -2169,7 +2021,6 @@ let selectedCategoryBase = 18;
         loadStateFromStorage();
         renderOfflineQueueBanner();
         renderDashboardTable();
-        renderRoadmapView();
         applyStaffUI();
         setAppRole('citizen');
       } catch (err) {
